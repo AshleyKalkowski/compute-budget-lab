@@ -1,0 +1,5028 @@
+{
+  "summary": {
+    "cases": 200,
+    "enumerated": 819200,
+    "exact": {
+      "points": 19465,
+      "optimal": 200,
+      "mean_regret": 0.0,
+      "worst_regret": 0.0
+    },
+    "greedy": {
+      "points": 17957,
+      "optimal": 48,
+      "mean_regret": 0.07691372887560988,
+      "worst_regret": 0.4117647058823529
+    },
+    "pair_control": {
+      "points": 17969,
+      "optimal": 48,
+      "mean_regret": 0.07620371855569244,
+      "worst_regret": 0.32941176470588235
+    },
+    "ideal_grover": 0.04963214474031702,
+    "two_draws": 0.01248436987400055
+  },
+  "cases": [
+    {
+      "seed": 61000,
+      "exact": 97,
+      "greedy": 97,
+      "pair_control": 97,
+      "best_path": [
+        2,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "greedy_path": [
+        2,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61001,
+      "exact": 88,
+      "greedy": 82,
+      "pair_control": 82,
+      "best_path": [
+        1,
+        1,
+        3,
+        2,
+        1,
+        2
+      ],
+      "greedy_path": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "better": 4,
+      "ideal_grover": 0.008766189217567444,
+      "two_draws": 0.0019521713256835938
+    },
+    {
+      "seed": 61002,
+      "exact": 99,
+      "greedy": 94,
+      "pair_control": 94,
+      "best_path": [
+        1,
+        2,
+        1,
+        3,
+        1,
+        0
+      ],
+      "greedy_path": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        0
+      ],
+      "better": 1,
+      "ideal_grover": 0.0021958353463560343,
+      "two_draws": 0.0004882216453552246
+    },
+    {
+      "seed": 61003,
+      "exact": 44,
+      "greedy": 43,
+      "pair_control": 43,
+      "best_path": [
+        3,
+        1,
+        0,
+        2,
+        1,
+        0
+      ],
+      "greedy_path": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        0
+      ],
+      "better": 2,
+      "ideal_grover": 0.004388811066746712,
+      "two_draws": 0.0009763240814208984
+    },
+    {
+      "seed": 61004,
+      "exact": 90,
+      "greedy": 84,
+      "pair_control": 84,
+      "best_path": [
+        1,
+        2,
+        1,
+        2,
+        3,
+        1
+      ],
+      "greedy_path": [
+        1,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "better": 1,
+      "ideal_grover": 0.0021958353463560343,
+      "two_draws": 0.0004882216453552246
+    },
+    {
+      "seed": 61005,
+      "exact": 124,
+      "greedy": 124,
+      "pair_control": 124,
+      "best_path": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "greedy_path": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61006,
+      "exact": 93,
+      "greedy": 74,
+      "pair_control": 74,
+      "best_path": [
+        0,
+        1,
+        2,
+        2,
+        1,
+        1
+      ],
+      "greedy_path": [
+        1,
+        1,
+        0,
+        2,
+        1,
+        1
+      ],
+      "better": 24,
+      "ideal_grover": 0.05191361904144287,
+      "two_draws": 0.011684417724609375
+    },
+    {
+      "seed": 61007,
+      "exact": 112,
+      "greedy": 112,
+      "pair_control": 112,
+      "best_path": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        2
+      ],
+      "greedy_path": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        2
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61008,
+      "exact": 101,
+      "greedy": 94,
+      "pair_control": 94,
+      "best_path": [
+        3,
+        2,
+        1,
+        3,
+        1,
+        0
+      ],
+      "greedy_path": [
+        2,
+        2,
+        1,
+        2,
+        1,
+        1
+      ],
+      "better": 14,
+      "ideal_grover": 0.03048197738826275,
+      "two_draws": 0.0068242549896240234
+    },
+    {
+      "seed": 61009,
+      "exact": 94,
+      "greedy": 93,
+      "pair_control": 93,
+      "best_path": [
+        1,
+        2,
+        3,
+        1,
+        2,
+        1
+      ],
+      "greedy_path": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        1
+      ],
+      "better": 2,
+      "ideal_grover": 0.004388811066746712,
+      "two_draws": 0.0009763240814208984
+    },
+    {
+      "seed": 61010,
+      "exact": 77,
+      "greedy": 77,
+      "pair_control": 77,
+      "best_path": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "greedy_path": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61011,
+      "exact": 100,
+      "greedy": 91,
+      "pair_control": 91,
+      "best_path": [
+        3,
+        0,
+        1,
+        2,
+        2,
+        1
+      ],
+      "greedy_path": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "better": 10,
+      "ideal_grover": 0.021829837933182716,
+      "two_draws": 0.004876852035522461
+    },
+    {
+      "seed": 61012,
+      "exact": 107,
+      "greedy": 85,
+      "pair_control": 85,
+      "best_path": [
+        3,
+        3,
+        0,
+        0,
+        3,
+        1
+      ],
+      "greedy_path": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        1
+      ],
+      "better": 69,
+      "ideal_grover": 0.14487714995630085,
+      "two_draws": 0.033407628536224365
+    },
+    {
+      "seed": 61013,
+      "exact": 90,
+      "greedy": 88,
+      "pair_control": 88,
+      "best_path": [
+        3,
+        0,
+        2,
+        2,
+        1,
+        3
+      ],
+      "greedy_path": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "better": 4,
+      "ideal_grover": 0.008766189217567444,
+      "two_draws": 0.0019521713256835938
+    },
+    {
+      "seed": 61014,
+      "exact": 71,
+      "greedy": 60,
+      "pair_control": 60,
+      "best_path": [
+        1,
+        0,
+        1,
+        2,
+        2,
+        1
+      ],
+      "greedy_path": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      "better": 41,
+      "ideal_grover": 0.08769924775697291,
+      "two_draws": 0.01991933584213257
+    },
+    {
+      "seed": 61015,
+      "exact": 93,
+      "greedy": 93,
+      "pair_control": 93,
+      "best_path": [
+        2,
+        1,
+        1,
+        2,
+        0,
+        1
+      ],
+      "greedy_path": [
+        2,
+        1,
+        1,
+        2,
+        0,
+        1
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61016,
+      "exact": 123,
+      "greedy": 118,
+      "pair_control": 118,
+      "best_path": [
+        1,
+        3,
+        2,
+        1,
+        1,
+        2
+      ],
+      "greedy_path": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        2
+      ],
+      "better": 2,
+      "ideal_grover": 0.004388811066746712,
+      "two_draws": 0.0009763240814208984
+    },
+    {
+      "seed": 61017,
+      "exact": 92,
+      "greedy": 92,
+      "pair_control": 92,
+      "best_path": [
+        1,
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "greedy_path": [
+        1,
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61018,
+      "exact": 123,
+      "greedy": 112,
+      "pair_control": 112,
+      "best_path": [
+        1,
+        2,
+        2,
+        3,
+        2,
+        1
+      ],
+      "greedy_path": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        1
+      ],
+      "better": 15,
+      "ideal_grover": 0.03263790509663522,
+      "two_draws": 0.007310807704925537
+    },
+    {
+      "seed": 61019,
+      "exact": 69,
+      "greedy": 69,
+      "pair_control": 69,
+      "best_path": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        0
+      ],
+      "greedy_path": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        0
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61020,
+      "exact": 105,
+      "greedy": 105,
+      "pair_control": 105,
+      "best_path": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1
+      ],
+      "greedy_path": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61021,
+      "exact": 108,
+      "greedy": 108,
+      "pair_control": 108,
+      "best_path": [
+        2,
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "greedy_path": [
+        2,
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61022,
+      "exact": 73,
+      "greedy": 72,
+      "pair_control": 72,
+      "best_path": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        0
+      ],
+      "greedy_path": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        0
+      ],
+      "better": 1,
+      "ideal_grover": 0.0021958353463560343,
+      "two_draws": 0.0004882216453552246
+    },
+    {
+      "seed": 61023,
+      "exact": 103,
+      "greedy": 75,
+      "pair_control": 75,
+      "best_path": [
+        2,
+        0,
+        3,
+        2,
+        1,
+        1
+      ],
+      "greedy_path": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "better": 228,
+      "ideal_grover": 0.4293724447488785,
+      "two_draws": 0.1082296371459961
+    },
+    {
+      "seed": 61024,
+      "exact": 114,
+      "greedy": 114,
+      "pair_control": 114,
+      "best_path": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        1
+      ],
+      "greedy_path": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        1
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61025,
+      "exact": 116,
+      "greedy": 99,
+      "pair_control": 99,
+      "best_path": [
+        3,
+        1,
+        3,
+        2,
+        1,
+        2
+      ],
+      "greedy_path": [
+        2,
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "better": 39,
+      "ideal_grover": 0.08353136270307004,
+      "two_draws": 0.01895231008529663
+    },
+    {
+      "seed": 61026,
+      "exact": 84,
+      "greedy": 82,
+      "pair_control": 82,
+      "best_path": [
+        1,
+        2,
+        0,
+        1,
+        1,
+        3
+      ],
+      "greedy_path": [
+        1,
+        0,
+        2,
+        1,
+        1,
+        2
+      ],
+      "better": 2,
+      "ideal_grover": 0.004388811066746712,
+      "two_draws": 0.0009763240814208984
+    },
+    {
+      "seed": 61027,
+      "exact": 92,
+      "greedy": 92,
+      "pair_control": 92,
+      "best_path": [
+        2,
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "greedy_path": [
+        2,
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61028,
+      "exact": 85,
+      "greedy": 78,
+      "pair_control": 78,
+      "best_path": [
+        1,
+        3,
+        1,
+        0,
+        2,
+        2
+      ],
+      "greedy_path": [
+        1,
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "better": 7,
+      "ideal_grover": 0.015310844173654914,
+      "two_draws": 0.003415048122406006
+    },
+    {
+      "seed": 61029,
+      "exact": 83,
+      "greedy": 82,
+      "pair_control": 82,
+      "best_path": [
+        2,
+        2,
+        2,
+        1,
+        0,
+        1
+      ],
+      "greedy_path": [
+        2,
+        2,
+        1,
+        1,
+        0,
+        2
+      ],
+      "better": 2,
+      "ideal_grover": 0.004388811066746712,
+      "two_draws": 0.0009763240814208984
+    },
+    {
+      "seed": 61030,
+      "exact": 102,
+      "greedy": 101,
+      "pair_control": 101,
+      "best_path": [
+        3,
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "greedy_path": [
+        2,
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "better": 4,
+      "ideal_grover": 0.008766189217567444,
+      "two_draws": 0.0019521713256835938
+    },
+    {
+      "seed": 61031,
+      "exact": 91,
+      "greedy": 91,
+      "pair_control": 91,
+      "best_path": [
+        2,
+        2,
+        0,
+        1,
+        1,
+        2
+      ],
+      "greedy_path": [
+        2,
+        2,
+        0,
+        1,
+        1,
+        2
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61032,
+      "exact": 84,
+      "greedy": 84,
+      "pair_control": 84,
+      "best_path": [
+        2,
+        2,
+        0,
+        1,
+        1,
+        1
+      ],
+      "greedy_path": [
+        2,
+        2,
+        0,
+        1,
+        1,
+        1
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61033,
+      "exact": 116,
+      "greedy": 106,
+      "pair_control": 106,
+      "best_path": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "greedy_path": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "better": 19,
+      "ideal_grover": 0.04123322921805084,
+      "two_draws": 0.009255826473236084
+    },
+    {
+      "seed": 61034,
+      "exact": 82,
+      "greedy": 79,
+      "pair_control": 79,
+      "best_path": [
+        0,
+        1,
+        1,
+        2,
+        2,
+        3
+      ],
+      "greedy_path": [
+        2,
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "better": 1,
+      "ideal_grover": 0.0021958353463560343,
+      "two_draws": 0.0004882216453552246
+    },
+    {
+      "seed": 61035,
+      "exact": 111,
+      "greedy": 94,
+      "pair_control": 94,
+      "best_path": [
+        1,
+        1,
+        3,
+        0,
+        2,
+        3
+      ],
+      "greedy_path": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "better": 38,
+      "ideal_grover": 0.08144321106374264,
+      "two_draws": 0.018468618392944336
+    },
+    {
+      "seed": 61036,
+      "exact": 80,
+      "greedy": 65,
+      "pair_control": 65,
+      "best_path": [
+        1,
+        3,
+        0,
+        3,
+        1,
+        1
+      ],
+      "greedy_path": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "better": 134,
+      "ideal_grover": 0.2693075444549322,
+      "two_draws": 0.06435942649841309
+    },
+    {
+      "seed": 61037,
+      "exact": 85,
+      "greedy": 50,
+      "pair_control": 57,
+      "best_path": [
+        0,
+        1,
+        3,
+        1,
+        1,
+        3
+      ],
+      "greedy_path": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "better": 880,
+      "ideal_grover": 0.9844732284545898,
+      "two_draws": 0.3835296630859375
+    },
+    {
+      "seed": 61038,
+      "exact": 96,
+      "greedy": 96,
+      "pair_control": 96,
+      "best_path": [
+        2,
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "greedy_path": [
+        2,
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61039,
+      "exact": 104,
+      "greedy": 104,
+      "pair_control": 104,
+      "best_path": [
+        2,
+        2,
+        1,
+        1,
+        2,
+        2
+      ],
+      "greedy_path": [
+        2,
+        2,
+        1,
+        1,
+        2,
+        2
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61040,
+      "exact": 91,
+      "greedy": 75,
+      "pair_control": 75,
+      "best_path": [
+        1,
+        2,
+        2,
+        1,
+        0,
+        2
+      ],
+      "greedy_path": [
+        1,
+        1,
+        2,
+        1,
+        0,
+        2
+      ],
+      "better": 37,
+      "ideal_grover": 0.07935225148685277,
+      "two_draws": 0.01798480749130249
+    },
+    {
+      "seed": 61041,
+      "exact": 94,
+      "greedy": 92,
+      "pair_control": 92,
+      "best_path": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "greedy_path": [
+        1,
+        1,
+        1,
+        2,
+        0,
+        2
+      ],
+      "better": 1,
+      "ideal_grover": 0.0021958353463560343,
+      "two_draws": 0.0004882216453552246
+    },
+    {
+      "seed": 61042,
+      "exact": 84,
+      "greedy": 79,
+      "pair_control": 79,
+      "best_path": [
+        1,
+        1,
+        1,
+        3,
+        2,
+        0
+      ],
+      "greedy_path": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "better": 8,
+      "ideal_grover": 0.01748669147491455,
+      "two_draws": 0.003902435302734375
+    },
+    {
+      "seed": 61043,
+      "exact": 109,
+      "greedy": 90,
+      "pair_control": 90,
+      "best_path": [
+        2,
+        2,
+        2,
+        3,
+        0,
+        1
+      ],
+      "greedy_path": [
+        1,
+        2,
+        2,
+        2,
+        0,
+        1
+      ],
+      "better": 33,
+      "ideal_grover": 0.07096030586399138,
+      "two_draws": 0.0160483717918396
+    },
+    {
+      "seed": 61044,
+      "exact": 90,
+      "greedy": 90,
+      "pair_control": 90,
+      "best_path": [
+        0,
+        2,
+        2,
+        0,
+        1,
+        3
+      ],
+      "greedy_path": [
+        0,
+        2,
+        2,
+        0,
+        1,
+        3
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61045,
+      "exact": 100,
+      "greedy": 100,
+      "pair_control": 100,
+      "best_path": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "greedy_path": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61046,
+      "exact": 91,
+      "greedy": 88,
+      "pair_control": 88,
+      "best_path": [
+        1,
+        1,
+        3,
+        2,
+        2,
+        0
+      ],
+      "greedy_path": [
+        0,
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "better": 3,
+      "ideal_grover": 0.006578928558155894,
+      "two_draws": 0.0014643073081970215
+    },
+    {
+      "seed": 61047,
+      "exact": 100,
+      "greedy": 93,
+      "pair_control": 93,
+      "best_path": [
+        2,
+        1,
+        3,
+        0,
+        3,
+        0
+      ],
+      "greedy_path": [
+        2,
+        1,
+        2,
+        0,
+        2,
+        1
+      ],
+      "better": 6,
+      "ideal_grover": 0.013132145628333092,
+      "two_draws": 0.002927541732788086
+    },
+    {
+      "seed": 61048,
+      "exact": 92,
+      "greedy": 92,
+      "pair_control": 92,
+      "best_path": [
+        1,
+        2,
+        0,
+        2,
+        2,
+        1
+      ],
+      "greedy_path": [
+        1,
+        2,
+        0,
+        2,
+        2,
+        1
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61049,
+      "exact": 100,
+      "greedy": 88,
+      "pair_control": 88,
+      "best_path": [
+        3,
+        0,
+        2,
+        1,
+        2,
+        1
+      ],
+      "greedy_path": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "better": 16,
+      "ideal_grover": 0.034790992736816406,
+      "two_draws": 0.0077972412109375
+    },
+    {
+      "seed": 61050,
+      "exact": 91,
+      "greedy": 78,
+      "pair_control": 78,
+      "best_path": [
+        2,
+        3,
+        0,
+        2,
+        1,
+        1
+      ],
+      "greedy_path": [
+        2,
+        1,
+        0,
+        2,
+        1,
+        1
+      ],
+      "better": 16,
+      "ideal_grover": 0.034790992736816406,
+      "two_draws": 0.0077972412109375
+    },
+    {
+      "seed": 61051,
+      "exact": 102,
+      "greedy": 94,
+      "pair_control": 94,
+      "best_path": [
+        1,
+        0,
+        2,
+        1,
+        2,
+        2
+      ],
+      "greedy_path": [
+        1,
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      "better": 6,
+      "ideal_grover": 0.013132145628333092,
+      "two_draws": 0.002927541732788086
+    },
+    {
+      "seed": 61052,
+      "exact": 80,
+      "greedy": 70,
+      "pair_control": 70,
+      "best_path": [
+        2,
+        0,
+        1,
+        2,
+        1,
+        2
+      ],
+      "greedy_path": [
+        1,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "better": 11,
+      "ideal_grover": 0.02399713988415897,
+      "two_draws": 0.005363881587982178
+    },
+    {
+      "seed": 61053,
+      "exact": 94,
+      "greedy": 92,
+      "pair_control": 92,
+      "best_path": [
+        0,
+        1,
+        2,
+        1,
+        3,
+        2
+      ],
+      "greedy_path": [
+        0,
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "better": 2,
+      "ideal_grover": 0.004388811066746712,
+      "two_draws": 0.0009763240814208984
+    },
+    {
+      "seed": 61054,
+      "exact": 107,
+      "greedy": 107,
+      "pair_control": 107,
+      "best_path": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "greedy_path": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61055,
+      "exact": 105,
+      "greedy": 105,
+      "pair_control": 105,
+      "best_path": [
+        2,
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "greedy_path": [
+        2,
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61056,
+      "exact": 81,
+      "greedy": 79,
+      "pair_control": 79,
+      "best_path": [
+        2,
+        2,
+        1,
+        1,
+        2,
+        1
+      ],
+      "greedy_path": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "better": 3,
+      "ideal_grover": 0.006578928558155894,
+      "two_draws": 0.0014643073081970215
+    },
+    {
+      "seed": 61057,
+      "exact": 75,
+      "greedy": 66,
+      "pair_control": 66,
+      "best_path": [
+        2,
+        2,
+        1,
+        1,
+        2,
+        0
+      ],
+      "greedy_path": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "better": 5,
+      "ideal_grover": 0.010950594441965222,
+      "two_draws": 0.0024399161338806152
+    },
+    {
+      "seed": 61058,
+      "exact": 101,
+      "greedy": 98,
+      "pair_control": 98,
+      "best_path": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "greedy_path": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "better": 1,
+      "ideal_grover": 0.0021958353463560343,
+      "two_draws": 0.0004882216453552246
+    },
+    {
+      "seed": 61059,
+      "exact": 113,
+      "greedy": 80,
+      "pair_control": 80,
+      "best_path": [
+        2,
+        3,
+        1,
+        1,
+        1,
+        2
+      ],
+      "greedy_path": [
+        0,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "better": 217,
+      "ideal_grover": 0.41182442218996584,
+      "two_draws": 0.10315030813217163
+    },
+    {
+      "seed": 61060,
+      "exact": 76,
+      "greedy": 70,
+      "pair_control": 70,
+      "best_path": [
+        1,
+        1,
+        2,
+        1,
+        3,
+        2
+      ],
+      "greedy_path": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        2
+      ],
+      "better": 7,
+      "ideal_grover": 0.015310844173654914,
+      "two_draws": 0.003415048122406006
+    },
+    {
+      "seed": 61061,
+      "exact": 124,
+      "greedy": 112,
+      "pair_control": 112,
+      "best_path": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "greedy_path": [
+        2,
+        1,
+        0,
+        2,
+        2,
+        1
+      ],
+      "better": 17,
+      "ideal_grover": 0.03694124170579016,
+      "two_draws": 0.008283555507659912
+    },
+    {
+      "seed": 61062,
+      "exact": 112,
+      "greedy": 110,
+      "pair_control": 110,
+      "best_path": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "greedy_path": [
+        1,
+        2,
+        1,
+        1,
+        2,
+        2
+      ],
+      "better": 2,
+      "ideal_grover": 0.004388811066746712,
+      "two_draws": 0.0009763240814208984
+    },
+    {
+      "seed": 61063,
+      "exact": 95,
+      "greedy": 95,
+      "pair_control": 95,
+      "best_path": [
+        1,
+        1,
+        1,
+        2,
+        0,
+        2
+      ],
+      "greedy_path": [
+        1,
+        1,
+        1,
+        2,
+        0,
+        2
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61064,
+      "exact": 124,
+      "greedy": 107,
+      "pair_control": 107,
+      "best_path": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "greedy_path": [
+        2,
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "better": 33,
+      "ideal_grover": 0.07096030586399138,
+      "two_draws": 0.0160483717918396
+    },
+    {
+      "seed": 61065,
+      "exact": 96,
+      "greedy": 84,
+      "pair_control": 84,
+      "best_path": [
+        1,
+        3,
+        3,
+        1,
+        0,
+        2
+      ],
+      "greedy_path": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "better": 43,
+      "ideal_grover": 0.09185591782443225,
+      "two_draws": 0.020885884761810303
+    },
+    {
+      "seed": 61066,
+      "exact": 90,
+      "greedy": 84,
+      "pair_control": 84,
+      "best_path": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        1
+      ],
+      "greedy_path": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        1
+      ],
+      "better": 6,
+      "ideal_grover": 0.013132145628333092,
+      "two_draws": 0.002927541732788086
+    },
+    {
+      "seed": 61067,
+      "exact": 103,
+      "greedy": 85,
+      "pair_control": 85,
+      "best_path": [
+        3,
+        1,
+        2,
+        2,
+        1,
+        1
+      ],
+      "greedy_path": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "better": 44,
+      "ideal_grover": 0.09393005073070526,
+      "two_draws": 0.021368980407714844
+    },
+    {
+      "seed": 61068,
+      "exact": 99,
+      "greedy": 95,
+      "pair_control": 95,
+      "best_path": [
+        2,
+        1,
+        3,
+        2,
+        1,
+        1
+      ],
+      "greedy_path": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1
+      ],
+      "better": 4,
+      "ideal_grover": 0.008766189217567444,
+      "two_draws": 0.0019521713256835938
+    },
+    {
+      "seed": 61069,
+      "exact": 99,
+      "greedy": 89,
+      "pair_control": 89,
+      "best_path": [
+        0,
+        2,
+        1,
+        1,
+        2,
+        1
+      ],
+      "greedy_path": [
+        2,
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "better": 6,
+      "ideal_grover": 0.013132145628333092,
+      "two_draws": 0.002927541732788086
+    },
+    {
+      "seed": 61070,
+      "exact": 68,
+      "greedy": 64,
+      "pair_control": 64,
+      "best_path": [
+        0,
+        1,
+        1,
+        0,
+        2,
+        3
+      ],
+      "greedy_path": [
+        0,
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "better": 1,
+      "ideal_grover": 0.0021958353463560343,
+      "two_draws": 0.0004882216453552246
+    },
+    {
+      "seed": 61071,
+      "exact": 92,
+      "greedy": 83,
+      "pair_control": 83,
+      "best_path": [
+        1,
+        1,
+        3,
+        1,
+        1,
+        2
+      ],
+      "greedy_path": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        2
+      ],
+      "better": 7,
+      "ideal_grover": 0.015310844173654914,
+      "two_draws": 0.003415048122406006
+    },
+    {
+      "seed": 61072,
+      "exact": 105,
+      "greedy": 95,
+      "pair_control": 95,
+      "best_path": [
+        2,
+        0,
+        2,
+        2,
+        1,
+        1
+      ],
+      "greedy_path": [
+        1,
+        1,
+        2,
+        2,
+        0,
+        1
+      ],
+      "better": 8,
+      "ideal_grover": 0.01748669147491455,
+      "two_draws": 0.003902435302734375
+    },
+    {
+      "seed": 61073,
+      "exact": 145,
+      "greedy": 118,
+      "pair_control": 118,
+      "best_path": [
+        1,
+        3,
+        2,
+        3,
+        1,
+        3
+      ],
+      "greedy_path": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "better": 114,
+      "ideal_grover": 0.2322423029690981,
+      "two_draws": 0.05488944053649902
+    },
+    {
+      "seed": 61074,
+      "exact": 114,
+      "greedy": 94,
+      "pair_control": 94,
+      "best_path": [
+        3,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "greedy_path": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "better": 73,
+      "ideal_grover": 0.15286777005530894,
+      "two_draws": 0.03532689809799194
+    },
+    {
+      "seed": 61075,
+      "exact": 118,
+      "greedy": 96,
+      "pair_control": 96,
+      "best_path": [
+        2,
+        2,
+        1,
+        3,
+        1,
+        1
+      ],
+      "greedy_path": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        1
+      ],
+      "better": 90,
+      "ideal_grover": 0.18633649684488773,
+      "two_draws": 0.043462514877319336
+    },
+    {
+      "seed": 61076,
+      "exact": 122,
+      "greedy": 118,
+      "pair_control": 118,
+      "best_path": [
+        2,
+        2,
+        1,
+        1,
+        3,
+        1
+      ],
+      "greedy_path": [
+        2,
+        2,
+        1,
+        1,
+        2,
+        1
+      ],
+      "better": 1,
+      "ideal_grover": 0.0021958353463560343,
+      "two_draws": 0.0004882216453552246
+    },
+    {
+      "seed": 61077,
+      "exact": 69,
+      "greedy": 69,
+      "pair_control": 69,
+      "best_path": [
+        2,
+        2,
+        1,
+        1,
+        0,
+        0
+      ],
+      "greedy_path": [
+        2,
+        2,
+        1,
+        1,
+        0,
+        0
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61078,
+      "exact": 103,
+      "greedy": 97,
+      "pair_control": 97,
+      "best_path": [
+        1,
+        2,
+        1,
+        3,
+        2,
+        1
+      ],
+      "greedy_path": [
+        1,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "better": 4,
+      "ideal_grover": 0.008766189217567444,
+      "two_draws": 0.0019521713256835938
+    },
+    {
+      "seed": 61079,
+      "exact": 105,
+      "greedy": 101,
+      "pair_control": 101,
+      "best_path": [
+        2,
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "greedy_path": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "better": 3,
+      "ideal_grover": 0.006578928558155894,
+      "two_draws": 0.0014643073081970215
+    },
+    {
+      "seed": 61080,
+      "exact": 103,
+      "greedy": 88,
+      "pair_control": 88,
+      "best_path": [
+        1,
+        1,
+        3,
+        2,
+        0,
+        3
+      ],
+      "greedy_path": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "better": 35,
+      "ideal_grover": 0.07516190293245018,
+      "two_draws": 0.017016828060150146
+    },
+    {
+      "seed": 61081,
+      "exact": 91,
+      "greedy": 89,
+      "pair_control": 89,
+      "best_path": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        3
+      ],
+      "greedy_path": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "better": 2,
+      "ideal_grover": 0.004388811066746712,
+      "two_draws": 0.0009763240814208984
+    },
+    {
+      "seed": 61082,
+      "exact": 127,
+      "greedy": 107,
+      "pair_control": 107,
+      "best_path": [
+        2,
+        3,
+        1,
+        1,
+        2,
+        2
+      ],
+      "greedy_path": [
+        1,
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "better": 87,
+      "ideal_grover": 0.18048788770101964,
+      "two_draws": 0.04202932119369507
+    },
+    {
+      "seed": 61083,
+      "exact": 99,
+      "greedy": 89,
+      "pair_control": 89,
+      "best_path": [
+        1,
+        1,
+        1,
+        3,
+        2,
+        2
+      ],
+      "greedy_path": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "better": 7,
+      "ideal_grover": 0.015310844173654914,
+      "two_draws": 0.003415048122406006
+    },
+    {
+      "seed": 61084,
+      "exact": 85,
+      "greedy": 80,
+      "pair_control": 80,
+      "best_path": [
+        1,
+        1,
+        3,
+        0,
+        1,
+        2
+      ],
+      "greedy_path": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "better": 5,
+      "ideal_grover": 0.010950594441965222,
+      "two_draws": 0.0024399161338806152
+    },
+    {
+      "seed": 61085,
+      "exact": 133,
+      "greedy": 132,
+      "pair_control": 132,
+      "best_path": [
+        3,
+        1,
+        0,
+        2,
+        2,
+        3
+      ],
+      "greedy_path": [
+        2,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "better": 2,
+      "ideal_grover": 0.004388811066746712,
+      "two_draws": 0.0009763240814208984
+    },
+    {
+      "seed": 61086,
+      "exact": 89,
+      "greedy": 77,
+      "pair_control": 77,
+      "best_path": [
+        2,
+        1,
+        1,
+        0,
+        2,
+        3
+      ],
+      "greedy_path": [
+        2,
+        1,
+        0,
+        1,
+        2,
+        1
+      ],
+      "better": 19,
+      "ideal_grover": 0.04123322921805084,
+      "two_draws": 0.009255826473236084
+    },
+    {
+      "seed": 61087,
+      "exact": 145,
+      "greedy": 145,
+      "pair_control": 145,
+      "best_path": [
+        2,
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "greedy_path": [
+        2,
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61088,
+      "exact": 93,
+      "greedy": 89,
+      "pair_control": 89,
+      "best_path": [
+        1,
+        2,
+        3,
+        0,
+        3,
+        1
+      ],
+      "greedy_path": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        1
+      ],
+      "better": 2,
+      "ideal_grover": 0.004388811066746712,
+      "two_draws": 0.0009763240814208984
+    },
+    {
+      "seed": 61089,
+      "exact": 81,
+      "greedy": 81,
+      "pair_control": 81,
+      "best_path": [
+        1,
+        2,
+        0,
+        1,
+        1,
+        3
+      ],
+      "greedy_path": [
+        1,
+        2,
+        0,
+        1,
+        1,
+        3
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61090,
+      "exact": 91,
+      "greedy": 90,
+      "pair_control": 90,
+      "best_path": [
+        3,
+        0,
+        1,
+        0,
+        2,
+        2
+      ],
+      "greedy_path": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "better": 3,
+      "ideal_grover": 0.006578928558155894,
+      "two_draws": 0.0014643073081970215
+    },
+    {
+      "seed": 61091,
+      "exact": 88,
+      "greedy": 83,
+      "pair_control": 83,
+      "best_path": [
+        1,
+        0,
+        1,
+        0,
+        2,
+        2
+      ],
+      "greedy_path": [
+        1,
+        0,
+        2,
+        0,
+        2,
+        1
+      ],
+      "better": 5,
+      "ideal_grover": 0.010950594441965222,
+      "two_draws": 0.0024399161338806152
+    },
+    {
+      "seed": 61092,
+      "exact": 94,
+      "greedy": 86,
+      "pair_control": 86,
+      "best_path": [
+        0,
+        0,
+        2,
+        3,
+        1,
+        1
+      ],
+      "greedy_path": [
+        0,
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "better": 3,
+      "ideal_grover": 0.006578928558155894,
+      "two_draws": 0.0014643073081970215
+    },
+    {
+      "seed": 61093,
+      "exact": 86,
+      "greedy": 82,
+      "pair_control": 82,
+      "best_path": [
+        2,
+        1,
+        1,
+        0,
+        2,
+        1
+      ],
+      "greedy_path": [
+        2,
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "better": 4,
+      "ideal_grover": 0.008766189217567444,
+      "two_draws": 0.0019521713256835938
+    },
+    {
+      "seed": 61094,
+      "exact": 115,
+      "greedy": 101,
+      "pair_control": 101,
+      "best_path": [
+        2,
+        0,
+        2,
+        1,
+        2,
+        2
+      ],
+      "greedy_path": [
+        2,
+        0,
+        2,
+        2,
+        1,
+        1
+      ],
+      "better": 19,
+      "ideal_grover": 0.04123322921805084,
+      "two_draws": 0.009255826473236084
+    },
+    {
+      "seed": 61095,
+      "exact": 90,
+      "greedy": 77,
+      "pair_control": 77,
+      "best_path": [
+        3,
+        0,
+        1,
+        2,
+        2,
+        1
+      ],
+      "greedy_path": [
+        1,
+        0,
+        1,
+        2,
+        2,
+        1
+      ],
+      "better": 17,
+      "ideal_grover": 0.03694124170579016,
+      "two_draws": 0.008283555507659912
+    },
+    {
+      "seed": 61096,
+      "exact": 117,
+      "greedy": 111,
+      "pair_control": 111,
+      "best_path": [
+        3,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "greedy_path": [
+        2,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "better": 4,
+      "ideal_grover": 0.008766189217567444,
+      "two_draws": 0.0019521713256835938
+    },
+    {
+      "seed": 61097,
+      "exact": 111,
+      "greedy": 108,
+      "pair_control": 108,
+      "best_path": [
+        3,
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "greedy_path": [
+        2,
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "better": 5,
+      "ideal_grover": 0.010950594441965222,
+      "two_draws": 0.0024399161338806152
+    },
+    {
+      "seed": 61098,
+      "exact": 120,
+      "greedy": 89,
+      "pair_control": 89,
+      "best_path": [
+        3,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "greedy_path": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "better": 101,
+      "ideal_grover": 0.207571066217497,
+      "two_draws": 0.04870837926864624
+    },
+    {
+      "seed": 61099,
+      "exact": 98,
+      "greedy": 98,
+      "pair_control": 98,
+      "best_path": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        1
+      ],
+      "greedy_path": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        1
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61100,
+      "exact": 98,
+      "greedy": 98,
+      "pair_control": 98,
+      "best_path": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "greedy_path": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61101,
+      "exact": 84,
+      "greedy": 82,
+      "pair_control": 82,
+      "best_path": [
+        0,
+        2,
+        1,
+        2,
+        0,
+        1
+      ],
+      "greedy_path": [
+        0,
+        2,
+        1,
+        1,
+        0,
+        2
+      ],
+      "better": 1,
+      "ideal_grover": 0.0021958353463560343,
+      "two_draws": 0.0004882216453552246
+    },
+    {
+      "seed": 61102,
+      "exact": 97,
+      "greedy": 97,
+      "pair_control": 97,
+      "best_path": [
+        1,
+        2,
+        1,
+        0,
+        2,
+        2
+      ],
+      "greedy_path": [
+        1,
+        2,
+        1,
+        0,
+        2,
+        2
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61103,
+      "exact": 105,
+      "greedy": 101,
+      "pair_control": 101,
+      "best_path": [
+        1,
+        1,
+        3,
+        1,
+        1,
+        2
+      ],
+      "greedy_path": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "better": 3,
+      "ideal_grover": 0.006578928558155894,
+      "two_draws": 0.0014643073081970215
+    },
+    {
+      "seed": 61104,
+      "exact": 90,
+      "greedy": 77,
+      "pair_control": 77,
+      "best_path": [
+        0,
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "greedy_path": [
+        0,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "better": 32,
+      "ideal_grover": 0.06885528564453125,
+      "two_draws": 0.01556396484375
+    },
+    {
+      "seed": 61105,
+      "exact": 96,
+      "greedy": 90,
+      "pair_control": 90,
+      "best_path": [
+        2,
+        1,
+        3,
+        2,
+        1,
+        1
+      ],
+      "greedy_path": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1
+      ],
+      "better": 2,
+      "ideal_grover": 0.004388811066746712,
+      "two_draws": 0.0009763240814208984
+    },
+    {
+      "seed": 61106,
+      "exact": 95,
+      "greedy": 95,
+      "pair_control": 95,
+      "best_path": [
+        2,
+        2,
+        0,
+        1,
+        1,
+        2
+      ],
+      "greedy_path": [
+        2,
+        2,
+        0,
+        1,
+        1,
+        2
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61107,
+      "exact": 82,
+      "greedy": 57,
+      "pair_control": 57,
+      "best_path": [
+        1,
+        1,
+        3,
+        1,
+        1,
+        2
+      ],
+      "greedy_path": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "better": 279,
+      "ideal_grover": 0.506741197546944,
+      "two_draws": 0.13159078359603882
+    },
+    {
+      "seed": 61108,
+      "exact": 99,
+      "greedy": 73,
+      "pair_control": 73,
+      "best_path": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "greedy_path": [
+        2,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "better": 176,
+      "ideal_grover": 0.3436765670776367,
+      "two_draws": 0.0840911865234375
+    },
+    {
+      "seed": 61109,
+      "exact": 100,
+      "greedy": 97,
+      "pair_control": 97,
+      "best_path": [
+        1,
+        2,
+        2,
+        1,
+        3,
+        0
+      ],
+      "greedy_path": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        0
+      ],
+      "better": 1,
+      "ideal_grover": 0.0021958353463560343,
+      "two_draws": 0.0004882216453552246
+    },
+    {
+      "seed": 61110,
+      "exact": 91,
+      "greedy": 91,
+      "pair_control": 91,
+      "best_path": [
+        2,
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      "greedy_path": [
+        2,
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61111,
+      "exact": 87,
+      "greedy": 87,
+      "pair_control": 87,
+      "best_path": [
+        1,
+        2,
+        2,
+        2,
+        0,
+        1
+      ],
+      "greedy_path": [
+        1,
+        2,
+        2,
+        2,
+        0,
+        1
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61112,
+      "exact": 91,
+      "greedy": 91,
+      "pair_control": 91,
+      "best_path": [
+        1,
+        2,
+        2,
+        2,
+        0,
+        1
+      ],
+      "greedy_path": [
+        1,
+        2,
+        2,
+        2,
+        0,
+        1
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61113,
+      "exact": 96,
+      "greedy": 96,
+      "pair_control": 96,
+      "best_path": [
+        2,
+        0,
+        1,
+        1,
+        1,
+        2
+      ],
+      "greedy_path": [
+        2,
+        0,
+        1,
+        1,
+        1,
+        2
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61114,
+      "exact": 104,
+      "greedy": 99,
+      "pair_control": 99,
+      "best_path": [
+        1,
+        0,
+        3,
+        2,
+        1,
+        2
+      ],
+      "greedy_path": [
+        1,
+        0,
+        2,
+        2,
+        1,
+        2
+      ],
+      "better": 3,
+      "ideal_grover": 0.006578928558155894,
+      "two_draws": 0.0014643073081970215
+    },
+    {
+      "seed": 61115,
+      "exact": 89,
+      "greedy": 70,
+      "pair_control": 70,
+      "best_path": [
+        1,
+        1,
+        1,
+        0,
+        3,
+        3
+      ],
+      "greedy_path": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "better": 89,
+      "ideal_grover": 0.18438969762064517,
+      "two_draws": 0.04298490285873413
+    },
+    {
+      "seed": 61116,
+      "exact": 95,
+      "greedy": 93,
+      "pair_control": 93,
+      "best_path": [
+        1,
+        2,
+        1,
+        3,
+        0,
+        2
+      ],
+      "greedy_path": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "better": 1,
+      "ideal_grover": 0.0021958353463560343,
+      "two_draws": 0.0004882216453552246
+    },
+    {
+      "seed": 61117,
+      "exact": 94,
+      "greedy": 73,
+      "pair_control": 73,
+      "best_path": [
+        2,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "greedy_path": [
+        2,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "better": 51,
+      "ideal_grover": 0.10837067174725235,
+      "two_draws": 0.02474731206893921
+    },
+    {
+      "seed": 61118,
+      "exact": 95,
+      "greedy": 95,
+      "pair_control": 95,
+      "best_path": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "greedy_path": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61119,
+      "exact": 109,
+      "greedy": 109,
+      "pair_control": 109,
+      "best_path": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "greedy_path": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61120,
+      "exact": 76,
+      "greedy": 58,
+      "pair_control": 58,
+      "best_path": [
+        1,
+        2,
+        0,
+        1,
+        2,
+        3
+      ],
+      "greedy_path": [
+        1,
+        2,
+        1,
+        1,
+        2,
+        1
+      ],
+      "better": 66,
+      "ideal_grover": 0.13885516114532948,
+      "two_draws": 0.0319669246673584
+    },
+    {
+      "seed": 61121,
+      "exact": 91,
+      "greedy": 74,
+      "pair_control": 74,
+      "best_path": [
+        2,
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      "greedy_path": [
+        2,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "better": 49,
+      "ideal_grover": 0.10425874986685812,
+      "two_draws": 0.023782670497894287
+    },
+    {
+      "seed": 61122,
+      "exact": 89,
+      "greedy": 71,
+      "pair_control": 71,
+      "best_path": [
+        3,
+        3,
+        1,
+        0,
+        0,
+        1
+      ],
+      "greedy_path": [
+        1,
+        2,
+        1,
+        0,
+        2,
+        1
+      ],
+      "better": 49,
+      "ideal_grover": 0.10425874986685812,
+      "two_draws": 0.023782670497894287
+    },
+    {
+      "seed": 61123,
+      "exact": 84,
+      "greedy": 83,
+      "pair_control": 83,
+      "best_path": [
+        1,
+        0,
+        2,
+        1,
+        1,
+        2
+      ],
+      "greedy_path": [
+        0,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "better": 2,
+      "ideal_grover": 0.004388811066746712,
+      "two_draws": 0.0009763240814208984
+    },
+    {
+      "seed": 61124,
+      "exact": 95,
+      "greedy": 94,
+      "pair_control": 94,
+      "best_path": [
+        3,
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "greedy_path": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "better": 1,
+      "ideal_grover": 0.0021958353463560343,
+      "two_draws": 0.0004882216453552246
+    },
+    {
+      "seed": 61125,
+      "exact": 121,
+      "greedy": 109,
+      "pair_control": 109,
+      "best_path": [
+        3,
+        3,
+        1,
+        2,
+        1,
+        3
+      ],
+      "greedy_path": [
+        2,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "better": 55,
+      "ideal_grover": 0.11656104936264455,
+      "two_draws": 0.026675164699554443
+    },
+    {
+      "seed": 61126,
+      "exact": 69,
+      "greedy": 69,
+      "pair_control": 69,
+      "best_path": [
+        2,
+        2,
+        1,
+        1,
+        0,
+        1
+      ],
+      "greedy_path": [
+        2,
+        2,
+        1,
+        1,
+        0,
+        1
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61127,
+      "exact": 94,
+      "greedy": 90,
+      "pair_control": 90,
+      "best_path": [
+        2,
+        2,
+        0,
+        1,
+        1,
+        2
+      ],
+      "greedy_path": [
+        2,
+        2,
+        1,
+        2,
+        1,
+        0
+      ],
+      "better": 2,
+      "ideal_grover": 0.004388811066746712,
+      "two_draws": 0.0009763240814208984
+    },
+    {
+      "seed": 61128,
+      "exact": 117,
+      "greedy": 97,
+      "pair_control": 97,
+      "best_path": [
+        1,
+        3,
+        1,
+        1,
+        2,
+        2
+      ],
+      "greedy_path": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "better": 69,
+      "ideal_grover": 0.14487714995630085,
+      "two_draws": 0.033407628536224365
+    },
+    {
+      "seed": 61129,
+      "exact": 111,
+      "greedy": 105,
+      "pair_control": 105,
+      "best_path": [
+        2,
+        0,
+        3,
+        2,
+        1,
+        1
+      ],
+      "greedy_path": [
+        2,
+        0,
+        2,
+        2,
+        1,
+        1
+      ],
+      "better": 5,
+      "ideal_grover": 0.010950594441965222,
+      "two_draws": 0.0024399161338806152
+    },
+    {
+      "seed": 61130,
+      "exact": 105,
+      "greedy": 103,
+      "pair_control": 103,
+      "best_path": [
+        1,
+        2,
+        3,
+        2,
+        0,
+        2
+      ],
+      "greedy_path": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "better": 4,
+      "ideal_grover": 0.008766189217567444,
+      "two_draws": 0.0019521713256835938
+    },
+    {
+      "seed": 61131,
+      "exact": 107,
+      "greedy": 102,
+      "pair_control": 102,
+      "best_path": [
+        1,
+        3,
+        2,
+        1,
+        2,
+        0
+      ],
+      "greedy_path": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "better": 6,
+      "ideal_grover": 0.013132145628333092,
+      "two_draws": 0.002927541732788086
+    },
+    {
+      "seed": 61132,
+      "exact": 90,
+      "greedy": 85,
+      "pair_control": 85,
+      "best_path": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        3
+      ],
+      "greedy_path": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "better": 2,
+      "ideal_grover": 0.004388811066746712,
+      "two_draws": 0.0009763240814208984
+    },
+    {
+      "seed": 61133,
+      "exact": 94,
+      "greedy": 80,
+      "pair_control": 80,
+      "best_path": [
+        0,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "greedy_path": [
+        2,
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      "better": 25,
+      "ideal_grover": 0.05404120893217623,
+      "two_draws": 0.01216977834701538
+    },
+    {
+      "seed": 61134,
+      "exact": 83,
+      "greedy": 74,
+      "pair_control": 74,
+      "best_path": [
+        1,
+        2,
+        3,
+        0,
+        1,
+        2
+      ],
+      "greedy_path": [
+        1,
+        2,
+        1,
+        1,
+        0,
+        2
+      ],
+      "better": 14,
+      "ideal_grover": 0.03048197738826275,
+      "two_draws": 0.0068242549896240234
+    },
+    {
+      "seed": 61135,
+      "exact": 98,
+      "greedy": 74,
+      "pair_control": 74,
+      "best_path": [
+        3,
+        2,
+        1,
+        1,
+        2,
+        0
+      ],
+      "greedy_path": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        0
+      ],
+      "better": 148,
+      "ideal_grover": 0.2946161776781082,
+      "two_draws": 0.07096004486083984
+    },
+    {
+      "seed": 61136,
+      "exact": 75,
+      "greedy": 63,
+      "pair_control": 63,
+      "best_path": [
+        2,
+        0,
+        1,
+        1,
+        2,
+        3
+      ],
+      "greedy_path": [
+        2,
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "better": 20,
+      "ideal_grover": 0.04337497055530548,
+      "two_draws": 0.009741783142089844
+    },
+    {
+      "seed": 61137,
+      "exact": 95,
+      "greedy": 61,
+      "pair_control": 65,
+      "best_path": [
+        3,
+        1,
+        1,
+        0,
+        1,
+        2
+      ],
+      "greedy_path": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "better": 190,
+      "ideal_grover": 0.36743598990142345,
+      "two_draws": 0.0906217098236084
+    },
+    {
+      "seed": 61138,
+      "exact": 98,
+      "greedy": 98,
+      "pair_control": 98,
+      "best_path": [
+        1,
+        2,
+        0,
+        1,
+        1,
+        2
+      ],
+      "greedy_path": [
+        1,
+        2,
+        0,
+        1,
+        1,
+        2
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61139,
+      "exact": 88,
+      "greedy": 66,
+      "pair_control": 66,
+      "best_path": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "greedy_path": [
+        2,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "better": 167,
+      "ideal_grover": 0.3281322249677032,
+      "two_draws": 0.07988065481185913
+    },
+    {
+      "seed": 61140,
+      "exact": 100,
+      "greedy": 96,
+      "pair_control": 96,
+      "best_path": [
+        3,
+        1,
+        2,
+        0,
+        2,
+        2
+      ],
+      "greedy_path": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "better": 4,
+      "ideal_grover": 0.008766189217567444,
+      "two_draws": 0.0019521713256835938
+    },
+    {
+      "seed": 61141,
+      "exact": 88,
+      "greedy": 85,
+      "pair_control": 85,
+      "best_path": [
+        3,
+        1,
+        0,
+        2,
+        2,
+        0
+      ],
+      "greedy_path": [
+        2,
+        1,
+        0,
+        2,
+        2,
+        0
+      ],
+      "better": 1,
+      "ideal_grover": 0.0021958353463560343,
+      "two_draws": 0.0004882216453552246
+    },
+    {
+      "seed": 61142,
+      "exact": 112,
+      "greedy": 106,
+      "pair_control": 106,
+      "best_path": [
+        1,
+        3,
+        2,
+        2,
+        0,
+        1
+      ],
+      "greedy_path": [
+        1,
+        2,
+        2,
+        2,
+        0,
+        1
+      ],
+      "better": 4,
+      "ideal_grover": 0.008766189217567444,
+      "two_draws": 0.0019521713256835938
+    },
+    {
+      "seed": 61143,
+      "exact": 96,
+      "greedy": 82,
+      "pair_control": 82,
+      "best_path": [
+        3,
+        0,
+        1,
+        1,
+        1,
+        2
+      ],
+      "greedy_path": [
+        1,
+        0,
+        2,
+        1,
+        1,
+        2
+      ],
+      "better": 22,
+      "ideal_grover": 0.04764995537698269,
+      "two_draws": 0.010713338851928711
+    },
+    {
+      "seed": 61144,
+      "exact": 105,
+      "greedy": 101,
+      "pair_control": 101,
+      "best_path": [
+        2,
+        1,
+        3,
+        1,
+        0,
+        2
+      ],
+      "greedy_path": [
+        2,
+        1,
+        2,
+        1,
+        0,
+        2
+      ],
+      "better": 4,
+      "ideal_grover": 0.008766189217567444,
+      "two_draws": 0.0019521713256835938
+    },
+    {
+      "seed": 61145,
+      "exact": 91,
+      "greedy": 91,
+      "pair_control": 91,
+      "best_path": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "greedy_path": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61146,
+      "exact": 57,
+      "greedy": 51,
+      "pair_control": 52,
+      "best_path": [
+        0,
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "greedy_path": [
+        0,
+        1,
+        0,
+        2,
+        1,
+        2
+      ],
+      "better": 22,
+      "ideal_grover": 0.04764995537698269,
+      "two_draws": 0.010713338851928711
+    },
+    {
+      "seed": 61147,
+      "exact": 131,
+      "greedy": 125,
+      "pair_control": 125,
+      "best_path": [
+        2,
+        1,
+        3,
+        2,
+        2,
+        1
+      ],
+      "greedy_path": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1
+      ],
+      "better": 4,
+      "ideal_grover": 0.008766189217567444,
+      "two_draws": 0.0019521713256835938
+    },
+    {
+      "seed": 61148,
+      "exact": 87,
+      "greedy": 83,
+      "pair_control": 83,
+      "best_path": [
+        0,
+        1,
+        3,
+        2,
+        2,
+        1
+      ],
+      "greedy_path": [
+        0,
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "better": 2,
+      "ideal_grover": 0.004388811066746712,
+      "two_draws": 0.0009763240814208984
+    },
+    {
+      "seed": 61149,
+      "exact": 112,
+      "greedy": 106,
+      "pair_control": 106,
+      "best_path": [
+        1,
+        2,
+        0,
+        3,
+        2,
+        1
+      ],
+      "greedy_path": [
+        1,
+        2,
+        0,
+        2,
+        2,
+        1
+      ],
+      "better": 1,
+      "ideal_grover": 0.0021958353463560343,
+      "two_draws": 0.0004882216453552246
+    },
+    {
+      "seed": 61150,
+      "exact": 113,
+      "greedy": 102,
+      "pair_control": 102,
+      "best_path": [
+        1,
+        2,
+        2,
+        3,
+        1,
+        0
+      ],
+      "greedy_path": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        2
+      ],
+      "better": 18,
+      "ideal_grover": 0.03908865340054035,
+      "two_draws": 0.008769750595092773
+    },
+    {
+      "seed": 61151,
+      "exact": 122,
+      "greedy": 122,
+      "pair_control": 122,
+      "best_path": [
+        2,
+        2,
+        1,
+        2,
+        1,
+        1
+      ],
+      "greedy_path": [
+        2,
+        2,
+        1,
+        2,
+        1,
+        1
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61152,
+      "exact": 98,
+      "greedy": 89,
+      "pair_control": 89,
+      "best_path": [
+        0,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "greedy_path": [
+        0,
+        2,
+        2,
+        1,
+        2,
+        1
+      ],
+      "better": 7,
+      "ideal_grover": 0.015310844173654914,
+      "two_draws": 0.003415048122406006
+    },
+    {
+      "seed": 61153,
+      "exact": 119,
+      "greedy": 116,
+      "pair_control": 116,
+      "best_path": [
+        0,
+        2,
+        3,
+        1,
+        2,
+        1
+      ],
+      "greedy_path": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        1
+      ],
+      "better": 2,
+      "ideal_grover": 0.004388811066746712,
+      "two_draws": 0.0009763240814208984
+    },
+    {
+      "seed": 61154,
+      "exact": 105,
+      "greedy": 102,
+      "pair_control": 102,
+      "best_path": [
+        1,
+        3,
+        0,
+        1,
+        2,
+        3
+      ],
+      "greedy_path": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "better": 3,
+      "ideal_grover": 0.006578928558155894,
+      "two_draws": 0.0014643073081970215
+    },
+    {
+      "seed": 61155,
+      "exact": 90,
+      "greedy": 86,
+      "pair_control": 86,
+      "best_path": [
+        1,
+        2,
+        1,
+        0,
+        3,
+        2
+      ],
+      "greedy_path": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "better": 6,
+      "ideal_grover": 0.013132145628333092,
+      "two_draws": 0.002927541732788086
+    },
+    {
+      "seed": 61156,
+      "exact": 81,
+      "greedy": 78,
+      "pair_control": 78,
+      "best_path": [
+        3,
+        1,
+        2,
+        2,
+        2,
+        0
+      ],
+      "greedy_path": [
+        1,
+        1,
+        0,
+        2,
+        2,
+        1
+      ],
+      "better": 10,
+      "ideal_grover": 0.021829837933182716,
+      "two_draws": 0.004876852035522461
+    },
+    {
+      "seed": 61157,
+      "exact": 111,
+      "greedy": 100,
+      "pair_control": 100,
+      "best_path": [
+        3,
+        1,
+        0,
+        2,
+        2,
+        3
+      ],
+      "greedy_path": [
+        2,
+        1,
+        0,
+        2,
+        2,
+        1
+      ],
+      "better": 21,
+      "ideal_grover": 0.045513878809288144,
+      "two_draws": 0.010227620601654053
+    },
+    {
+      "seed": 61158,
+      "exact": 88,
+      "greedy": 87,
+      "pair_control": 87,
+      "best_path": [
+        1,
+        2,
+        1,
+        0,
+        1,
+        2
+      ],
+      "greedy_path": [
+        1,
+        0,
+        1,
+        2,
+        1,
+        2
+      ],
+      "better": 1,
+      "ideal_grover": 0.0021958353463560343,
+      "two_draws": 0.0004882216453552246
+    },
+    {
+      "seed": 61159,
+      "exact": 125,
+      "greedy": 99,
+      "pair_control": 99,
+      "best_path": [
+        3,
+        2,
+        2,
+        1,
+        0,
+        3
+      ],
+      "greedy_path": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "better": 239,
+      "ideal_grover": 0.4466128235217184,
+      "two_draws": 0.11329454183578491
+    },
+    {
+      "seed": 61160,
+      "exact": 79,
+      "greedy": 75,
+      "pair_control": 75,
+      "best_path": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "greedy_path": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "better": 6,
+      "ideal_grover": 0.013132145628333092,
+      "two_draws": 0.002927541732788086
+    },
+    {
+      "seed": 61161,
+      "exact": 125,
+      "greedy": 125,
+      "pair_control": 125,
+      "best_path": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "greedy_path": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61162,
+      "exact": 79,
+      "greedy": 68,
+      "pair_control": 68,
+      "best_path": [
+        2,
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "greedy_path": [
+        2,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "better": 14,
+      "ideal_grover": 0.03048197738826275,
+      "two_draws": 0.0068242549896240234
+    },
+    {
+      "seed": 61163,
+      "exact": 112,
+      "greedy": 94,
+      "pair_control": 94,
+      "best_path": [
+        2,
+        1,
+        2,
+        1,
+        0,
+        2
+      ],
+      "greedy_path": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "better": 46,
+      "ideal_grover": 0.09806991927325726,
+      "two_draws": 0.022334814071655273
+    },
+    {
+      "seed": 61164,
+      "exact": 116,
+      "greedy": 93,
+      "pair_control": 93,
+      "best_path": [
+        2,
+        2,
+        0,
+        3,
+        1,
+        1
+      ],
+      "greedy_path": [
+        2,
+        2,
+        0,
+        1,
+        1,
+        1
+      ],
+      "better": 81,
+      "ideal_grover": 0.16871666559018195,
+      "two_draws": 0.03915971517562866
+    },
+    {
+      "seed": 61165,
+      "exact": 93,
+      "greedy": 93,
+      "pair_control": 93,
+      "best_path": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "greedy_path": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61166,
+      "exact": 88,
+      "greedy": 80,
+      "pair_control": 80,
+      "best_path": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "greedy_path": [
+        1,
+        2,
+        2,
+        1,
+        0,
+        1
+      ],
+      "better": 6,
+      "ideal_grover": 0.013132145628333092,
+      "two_draws": 0.002927541732788086
+    },
+    {
+      "seed": 61167,
+      "exact": 89,
+      "greedy": 85,
+      "pair_control": 85,
+      "best_path": [
+        2,
+        0,
+        2,
+        0,
+        1,
+        1
+      ],
+      "greedy_path": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        2
+      ],
+      "better": 2,
+      "ideal_grover": 0.004388811066746712,
+      "two_draws": 0.0009763240814208984
+    },
+    {
+      "seed": 61168,
+      "exact": 105,
+      "greedy": 101,
+      "pair_control": 101,
+      "best_path": [
+        2,
+        2,
+        3,
+        1,
+        2,
+        1
+      ],
+      "greedy_path": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        1
+      ],
+      "better": 2,
+      "ideal_grover": 0.004388811066746712,
+      "two_draws": 0.0009763240814208984
+    },
+    {
+      "seed": 61169,
+      "exact": 105,
+      "greedy": 91,
+      "pair_control": 91,
+      "best_path": [
+        1,
+        3,
+        2,
+        1,
+        3,
+        1
+      ],
+      "greedy_path": [
+        2,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "better": 31,
+      "ideal_grover": 0.06674744910560548,
+      "two_draws": 0.01507943868637085
+    },
+    {
+      "seed": 61170,
+      "exact": 95,
+      "greedy": 95,
+      "pair_control": 95,
+      "best_path": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        1
+      ],
+      "greedy_path": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        1
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61171,
+      "exact": 85,
+      "greedy": 75,
+      "pair_control": 75,
+      "best_path": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "greedy_path": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        0
+      ],
+      "better": 17,
+      "ideal_grover": 0.03694124170579016,
+      "two_draws": 0.008283555507659912
+    },
+    {
+      "seed": 61172,
+      "exact": 96,
+      "greedy": 85,
+      "pair_control": 85,
+      "best_path": [
+        1,
+        2,
+        3,
+        1,
+        3,
+        0
+      ],
+      "greedy_path": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "better": 9,
+      "ideal_grover": 0.019659688929095864,
+      "two_draws": 0.004389703273773193
+    },
+    {
+      "seed": 61173,
+      "exact": 126,
+      "greedy": 110,
+      "pair_control": 110,
+      "best_path": [
+        2,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "greedy_path": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "better": 10,
+      "ideal_grover": 0.021829837933182716,
+      "two_draws": 0.004876852035522461
+    },
+    {
+      "seed": 61174,
+      "exact": 107,
+      "greedy": 103,
+      "pair_control": 103,
+      "best_path": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "greedy_path": [
+        2,
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "better": 2,
+      "ideal_grover": 0.004388811066746712,
+      "two_draws": 0.0009763240814208984
+    },
+    {
+      "seed": 61175,
+      "exact": 87,
+      "greedy": 87,
+      "pair_control": 87,
+      "best_path": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        0
+      ],
+      "greedy_path": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        0
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61176,
+      "exact": 119,
+      "greedy": 101,
+      "pair_control": 101,
+      "best_path": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        2
+      ],
+      "greedy_path": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "better": 13,
+      "ideal_grover": 0.028323208214715123,
+      "two_draws": 0.006337583065032959
+    },
+    {
+      "seed": 61177,
+      "exact": 85,
+      "greedy": 84,
+      "pair_control": 84,
+      "best_path": [
+        2,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "greedy_path": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "better": 1,
+      "ideal_grover": 0.0021958353463560343,
+      "two_draws": 0.0004882216453552246
+    },
+    {
+      "seed": 61178,
+      "exact": 87,
+      "greedy": 87,
+      "pair_control": 87,
+      "best_path": [
+        1,
+        1,
+        2,
+        2,
+        0,
+        2
+      ],
+      "greedy_path": [
+        1,
+        1,
+        2,
+        2,
+        0,
+        2
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61179,
+      "exact": 106,
+      "greedy": 106,
+      "pair_control": 106,
+      "best_path": [
+        1,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "greedy_path": [
+        1,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61180,
+      "exact": 105,
+      "greedy": 90,
+      "pair_control": 90,
+      "best_path": [
+        1,
+        1,
+        3,
+        1,
+        2,
+        2
+      ],
+      "greedy_path": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "better": 26,
+      "ideal_grover": 0.05616597272455692,
+      "two_draws": 0.012655019760131836
+    },
+    {
+      "seed": 61181,
+      "exact": 91,
+      "greedy": 80,
+      "pair_control": 80,
+      "best_path": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "greedy_path": [
+        2,
+        0,
+        2,
+        1,
+        2,
+        1
+      ],
+      "better": 26,
+      "ideal_grover": 0.05616597272455692,
+      "two_draws": 0.012655019760131836
+    },
+    {
+      "seed": 61182,
+      "exact": 89,
+      "greedy": 89,
+      "pair_control": 89,
+      "best_path": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "greedy_path": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61183,
+      "exact": 85,
+      "greedy": 82,
+      "pair_control": 82,
+      "best_path": [
+        0,
+        1,
+        1,
+        3,
+        2,
+        0
+      ],
+      "greedy_path": [
+        2,
+        1,
+        1,
+        2,
+        0,
+        1
+      ],
+      "better": 2,
+      "ideal_grover": 0.004388811066746712,
+      "two_draws": 0.0009763240814208984
+    },
+    {
+      "seed": 61184,
+      "exact": 86,
+      "greedy": 81,
+      "pair_control": 81,
+      "best_path": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "greedy_path": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        0
+      ],
+      "better": 5,
+      "ideal_grover": 0.010950594441965222,
+      "two_draws": 0.0024399161338806152
+    },
+    {
+      "seed": 61185,
+      "exact": 70,
+      "greedy": 59,
+      "pair_control": 59,
+      "best_path": [
+        2,
+        1,
+        1,
+        3,
+        1,
+        0
+      ],
+      "greedy_path": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "better": 47,
+      "ideal_grover": 0.10013565770350397,
+      "two_draws": 0.022817552089691162
+    },
+    {
+      "seed": 61186,
+      "exact": 93,
+      "greedy": 93,
+      "pair_control": 93,
+      "best_path": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "greedy_path": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61187,
+      "exact": 121,
+      "greedy": 121,
+      "pair_control": 121,
+      "best_path": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "greedy_path": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61188,
+      "exact": 82,
+      "greedy": 74,
+      "pair_control": 74,
+      "best_path": [
+        1,
+        2,
+        0,
+        1,
+        2,
+        1
+      ],
+      "greedy_path": [
+        2,
+        1,
+        0,
+        1,
+        2,
+        1
+      ],
+      "better": 17,
+      "ideal_grover": 0.03694124170579016,
+      "two_draws": 0.008283555507659912
+    },
+    {
+      "seed": 61189,
+      "exact": 73,
+      "greedy": 65,
+      "pair_control": 65,
+      "best_path": [
+        3,
+        2,
+        1,
+        1,
+        0,
+        1
+      ],
+      "greedy_path": [
+        1,
+        2,
+        1,
+        1,
+        0,
+        1
+      ],
+      "better": 5,
+      "ideal_grover": 0.010950594441965222,
+      "two_draws": 0.0024399161338806152
+    },
+    {
+      "seed": 61190,
+      "exact": 71,
+      "greedy": 58,
+      "pair_control": 58,
+      "best_path": [
+        2,
+        2,
+        0,
+        1,
+        1,
+        3
+      ],
+      "greedy_path": [
+        1,
+        1,
+        0,
+        1,
+        2,
+        1
+      ],
+      "better": 78,
+      "ideal_grover": 0.1627939771860838,
+      "two_draws": 0.03772330284118652
+    },
+    {
+      "seed": 61191,
+      "exact": 101,
+      "greedy": 81,
+      "pair_control": 81,
+      "best_path": [
+        3,
+        2,
+        0,
+        3,
+        1,
+        2
+      ],
+      "greedy_path": [
+        2,
+        2,
+        0,
+        1,
+        1,
+        1
+      ],
+      "better": 71,
+      "ideal_grover": 0.14887798367999494,
+      "two_draws": 0.034367501735687256
+    },
+    {
+      "seed": 61192,
+      "exact": 89,
+      "greedy": 89,
+      "pair_control": 89,
+      "best_path": [
+        2,
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "greedy_path": [
+        2,
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "better": 0,
+      "ideal_grover": 0.0,
+      "two_draws": 0.0
+    },
+    {
+      "seed": 61193,
+      "exact": 104,
+      "greedy": 100,
+      "pair_control": 100,
+      "best_path": [
+        2,
+        2,
+        1,
+        2,
+        3,
+        1
+      ],
+      "greedy_path": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "better": 1,
+      "ideal_grover": 0.0021958353463560343,
+      "two_draws": 0.0004882216453552246
+    },
+    {
+      "seed": 61194,
+      "exact": 83,
+      "greedy": 78,
+      "pair_control": 78,
+      "best_path": [
+        1,
+        1,
+        2,
+        3,
+        0,
+        1
+      ],
+      "greedy_path": [
+        1,
+        1,
+        2,
+        2,
+        0,
+        1
+      ],
+      "better": 6,
+      "ideal_grover": 0.013132145628333092,
+      "two_draws": 0.002927541732788086
+    },
+    {
+      "seed": 61195,
+      "exact": 104,
+      "greedy": 80,
+      "pair_control": 80,
+      "best_path": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        1
+      ],
+      "greedy_path": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "better": 108,
+      "ideal_grover": 0.22091250121593475,
+      "two_draws": 0.052039146423339844
+    },
+    {
+      "seed": 61196,
+      "exact": 108,
+      "greedy": 105,
+      "pair_control": 105,
+      "best_path": [
+        0,
+        3,
+        2,
+        1,
+        1,
+        2
+      ],
+      "greedy_path": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        2
+      ],
+      "better": 1,
+      "ideal_grover": 0.0021958353463560343,
+      "two_draws": 0.0004882216453552246
+    },
+    {
+      "seed": 61197,
+      "exact": 114,
+      "greedy": 113,
+      "pair_control": 113,
+      "best_path": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        2
+      ],
+      "greedy_path": [
+        1,
+        2,
+        1,
+        1,
+        2,
+        2
+      ],
+      "better": 1,
+      "ideal_grover": 0.0021958353463560343,
+      "two_draws": 0.0004882216453552246
+    },
+    {
+      "seed": 61198,
+      "exact": 93,
+      "greedy": 79,
+      "pair_control": 79,
+      "best_path": [
+        2,
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "greedy_path": [
+        2,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "better": 49,
+      "ideal_grover": 0.10425874986685812,
+      "two_draws": 0.023782670497894287
+    },
+    {
+      "seed": 61199,
+      "exact": 95,
+      "greedy": 85,
+      "pair_control": 85,
+      "best_path": [
+        1,
+        0,
+        3,
+        2,
+        1,
+        1
+      ],
+      "greedy_path": [
+        0,
+        2,
+        1,
+        2,
+        1,
+        1
+      ],
+      "better": 12,
+      "ideal_grover": 0.026161596179008484,
+      "two_draws": 0.005850791931152344
+    }
+  ]
+}

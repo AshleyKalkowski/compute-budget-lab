@@ -1,0 +1,8 @@
+# Protocol sealed before running the synthetic test
+Question: How much assumed utility is lost by choosing the best utility per budget share first, when a small portfolio can fit inside an exact search?
+
+Use 200 independent deterministic seeds 61000 through 61199, six projects, CPU budget 20 units and GPU budget 10 units. The GPU budget represents 12 nominal units after holding two in reserve. Units are abstract and do not change real quotas. Each project offers skip, CPU pilot, GPU test or both. A pilot costs 2–8 CPU units for 3–16 points. A GPU test costs 1–3 CPU plus 2–6 GPU for 7–32 points. Doing both costs the sum and earns the better value plus 1–6 points for cross-checking. Draw integers uniformly in this order. Rewards are arbitrary synthetic priorities.
+
+Compare descending utility per sum of resource shares with a multiple-choice exact dynamic program. Independently enumerate all 4,096 schedules per case, including infeasible ones, to confirm the optimum. Equal ratios prefer earlier projects then earlier modes. Primary outcome is mean of per-case relative regret. Report optimal cases, worst regret and total points. Secondary control is the best of greedy and every one- or two-project feasible choice.
+
+For each case, mark only feasible schedules strictly above the greedy threshold. Compute the ideal probability of improving it in one Grover iteration on the full 12-bit space and compare with two independent uniform draws, allowing a second check for the measured candidate. Include cases with no improvements. Keep the greedy fallback. No hardware circuit, quantum advantage, cost model or measured application value. Use exact CPU scheduling if verified and compare no throughput claims.
