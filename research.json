@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "compute-budget-lab",
+  "title": "Compute Budget Lab",
+  "author": "Ashley Kalkowski",
+  "project_assistance": "OpenAI Codex",
+  "repository": "https://github.com/AshleyKalkowski/compute-budget-lab",
+  "baseline_commit": "f108c1ee899fac3857fe1b159a08dff05d5b7c91",
+  "baseline_committed_utc": "2026-12-28T22:13:38Z",
+  "snapshot": "https://github.com/AshleyKalkowski/compute-budget-lab/tree/f108c1ee899fac3857fe1b159a08dff05d5b7c91",
+  "evidence": "A local CPU benchmark compares dynamic programming and two greedy controls against exhaustive enumeration on 200 synthetic scheduling cases. The quantum calculation is analytical.",
+  "entry_point": "benchmark.py",
+  "code_license": {
+    "spdx": "MIT",
+    "applies_only_to": "benchmark.py",
+    "scope": "LICENSE.txt"
+  },
+  "provenance": "PROVENANCE.md",
+  "citation": "CITATION.cff",
+  "baseline_files": [
+    {
+      "path": "benchmark.py",
+      "url": "https://raw.githubusercontent.com/AshleyKalkowski/compute-budget-lab/f108c1ee899fac3857fe1b159a08dff05d5b7c91/benchmark.py",
+      "sha256": "0c392af74fb6a3369d46277ff7b8b233620db8ea0ccd7e0133a353e10a43c284",
+      "bytes": 2840
+    },
+    {
+      "path": "results.json",
+      "url": "https://raw.githubusercontent.com/AshleyKalkowski/compute-budget-lab/f108c1ee899fac3857fe1b159a08dff05d5b7c91/results.json",
+      "sha256": "01a2277ae2c89a3312fc4255d41bc2446b693874e9cc6c0b0a88340e07d56d72",
+      "bytes": 83017
+    },
+    {
+      "path": "protocol.md",
+      "url": "https://raw.githubusercontent.com/AshleyKalkowski/compute-budget-lab/f108c1ee899fac3857fe1b159a08dff05d5b7c91/protocol.md",
+      "sha256": "794416dfa5034e74998852c494d023425a8d5cb5de56bc6a303a0c64106965d4",
+      "bytes": 1734
+    }
+  ],
+  "runtime": "Python 3.14 standard library, assertions enabled",
+  "commands": [
+    "python benchmark.py"
+  ],
+  "output_note": "Run a copy in a fresh directory. The script writes results.json beside itself.",
+  "inputs": {
+    "seeds_inclusive": [
+      61000,
+      61199
+    ],
+    "projects": 6,
+    "modes_per_project": 4,
+    "budgets": {
+      "cpu": 20,
+      "gpu": 10
+    },
+    "schedules_per_case": 4096
+  },
+  "results": {
+    "cases": 200,
+    "enumerated": 819200,
+    "exact": {
+      "points": 19465,
+      "optimal": 200,
+      "mean_regret": 0.0,
+      "worst_regret": 0.0
+    },
+    "greedy": {
+      "points": 17957,
+      "optimal": 48,
+      "mean_regret": 0.07691372887560988,
+      "worst_regret": 0.4117647058823529
+    },
+    "pair_control": {
+      "points": 17969,
+      "optimal": 48,
+      "mean_regret": 0.07620371855569244,
+      "worst_regret": 0.32941176470588235
+    },
+    "ideal_grover": 0.04963214474031702,
+    "two_draws": 0.01248436987400055
+  },
+  "hardware_evidence": {
+    "execution": "local CPU",
+    "quantum_hardware": false,
+    "ibm_role": "educational reference only"
+  },
+  "references": [
+    "https://globals.ieice.org/en_transactions/fundamentals/10.1587/e80-a_3_582/_p",
+    "https://quantum.cloud.ibm.com/learning/en/modules/computer-science/grovers",
+    "https://arxiv.org/abs/1912.04088"
+  ],
+  "limitations": [
+    "Synthetic points and costs",
+    "No measured queue, throughput or cost savings",
+    "Ideal success probabilities exclude oracle construction and physical execution"
+  ]
+}

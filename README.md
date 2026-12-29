@@ -30,6 +30,12 @@ In a thought experiment, an ideal oracle marks feasible schedules that beat the 
 
 The group and budget constraints follow the [multidimensional multiple-choice knapsack literature](https://globals.ieice.org/en_transactions/fundamentals/10.1587/e80-a_3_582/_p). The ideal probability follows [IBM's Grover lesson](https://quantum.cloud.ibm.com/learning/en/modules/computer-science/grovers). [Gilliam, Woerner and Gonciulea](https://arxiv.org/abs/1912.04088) study threshold search for constrained optimization and its oracle costs. This study contributes a reproducible test configuration and negative routing result. A priority or new-algorithm claim would be unwarranted.
 
-Reproduce with Python 3.14 and the standard library by running python benchmark.py. The included protocol.md describes the inputs and metrics. The results.json file contains all 200 cases. The protocol and script were prepared together before the first run, without an external preregistration.
+With Python 3.14 and assertions enabled, run `python benchmark.py` on a copy of the script in a fresh directory. It writes `results.json` beside the script and replaces any existing file of that name. The included protocol.md describes the inputs and metrics. The results.json file contains all 200 cases. The protocol and script were prepared together before the first run, without an external preregistration.
 
 More independent experiments at [Ashley Kalkowski Research](https://ashleykalkowski.com/projects/competition-lab/).
+
+## Evidence and citation
+
+See the [source and verification notes](PROVENANCE.md), [machine-readable record](research.json) and [citation file](CITATION.cff).
+
+The [MIT license](LICENSE.txt) covers only `benchmark.py`. The results, documentation, third-party materials and other software are outside this grant.

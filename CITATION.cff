@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+type: software
+title: "Compute Budget Lab"
+message: >-
+  Cite Ashley Kalkowski and this benchmark snapshot when referring to the recorded results.
+  The current MIT grant covers benchmark.py only. See LICENSE.txt for its scope.
+authors:
+  - family-names: Kalkowski
+    given-names: Ashley
+repository-code: "https://github.com/AshleyKalkowski/compute-budget-lab"
+url: "https://github.com/AshleyKalkowski/compute-budget-lab/tree/f108c1ee899fac3857fe1b159a08dff05d5b7c91"
+commit: "f108c1ee899fac3857fe1b159a08dff05d5b7c91"
+date-released: "2026-12-28"
+abstract: >-
+  A local CPU benchmark compares dynamic programming and two greedy controls against exhaustive enumeration on 200 synthetic scheduling cases. The quantum calculation is analytical.
+keywords:
+  - resource allocation
+  - dynamic programming
+  - knapsack problem
+  - reproducibility
